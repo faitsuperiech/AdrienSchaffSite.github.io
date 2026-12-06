@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soap Bubble — Adrien Schaff</title>
+  <meta name="description" content="Soap Bubble — project by Adrien Schaff, CG artist.">
+  <meta property="og:title" content="Soap Bubble — Adrien Schaff">
+  <meta property="og:description" content="Soap Bubble — project by Adrien Schaff, CG artist.">
+  <meta property="og:image" content="assets/img/hero.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Permanent+Marker&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="index.html">Adrien Schaff</a>
+      <ul class="nav-links">
+        <li><a href="index.html"><span data-lang="fr">Accueil</span><span data-lang="en">Home</span></a></li>
+        <li><a href="fx.html"><span data-lang="fr">FX</span><span data-lang="en">FX</span></a></li>
+        <li><a href="rig.html"><span data-lang="fr">Rig</span><span data-lang="en">Rig</span></a></li>
+        <li><a href="lookdev.html"><span data-lang="fr">Lookdev</span><span data-lang="en">Lookdev</span></a></li>
+        <li><a href="modeling.html"><span data-lang="fr">Modélisation</span><span data-lang="en">Modeling</span></a></li>
+      </ul>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-set="fr">FR</button>
+        <button type="button" data-set="en">EN</button>
+      </div>
+      <button class="menu-btn" type="button" aria-label="Menu">
+        <svg width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="project-head">
+      <a class="back" href="index.html"><span data-lang="fr">← Tous les projets</span><span data-lang="en">← All projects</span></a>
+      <p class="card-cat"><span data-lang="fr">FX</span><span data-lang="en">FX</span></p>
+      <h1><span data-lang="fr">Bulle de savon</span><span data-lang="en">Soap Bubble</span></h1>
+      <div class="project-desc"><p data-lang="fr">Un mélange d’un solveur FLIP et d’une propagation de source pyro. Les normales sont lissées pour que la jonction entre les deux soit invisible au rendu, et un peu de Copernicus simule les tourbillons sur l’épaisseur pour l’irisation.</p><p data-lang="en">A mix of a FLIP solver and a pyro source propagation. The normals are smoothed so the seam between the two is invisible in the render, and a bit of Copernicus drives a swirl simulation on the thickness for the iridescence.</p></div>
+      <div class="tools"><span class="tools-label"><span data-lang="fr">Logiciels</span><span data-lang="en">Tools</span></span><ul><li class="tool"><img src="assets/img/tools/houdini.png" alt="Houdini" onerror="this.remove()"><span>Houdini</span></li><li class="tool"><img src="assets/img/tools/renderman.png" alt="RenderMan" onerror="this.remove()"><span>RenderMan</span></li><li class="tool"><img src="assets/img/tools/nuke.png" alt="Nuke" onerror="this.remove()"><span>Nuke</span></li></ul></div>
+    </section>
+    <section class="section project-media">
+        <video class="player" src="assets/video/soap-bubble.mp4" poster="assets/img/soap-bubble-comp.jpg" controls loop muted playsinline preload="metadata"></video>
+        <video class="player" src="assets/video/soap-bubble-breakdown.mp4" poster="assets/img/soap-bubble-render.jpg" controls loop muted playsinline preload="metadata"></video>
+        <div class="shots">
+          <button class="shot" type="button"><img src="assets/img/soap-bubble-render.jpg" alt="Soap Bubble Render" loading="lazy"><span class="cap">Render</span></button>
+          <button class="shot" type="button"><img src="assets/img/soap-bubble-comp.jpg" alt="Soap Bubble Comp" loading="lazy"><span class="cap">Comp</span></button>
+          <button class="shot" type="button"><img src="assets/img/soap-bubble-geo.jpg" alt="Soap Bubble Geo" loading="lazy"><span class="cap">Geo</span></button>
+          <button class="shot" type="button"><img src="assets/img/soap-bubble-smooth.jpg" alt="Soap Bubble Smooth normals" loading="lazy"><span class="cap">Smooth normals</span></button>
+        </div>
+    </section>
+    <nav class="section project-nav">
+      <a href="project-bike-ride.html">← <span data-lang="fr">Balade à vélo</span><span data-lang="en">Bike Ride</span></a>
+      <a href="project-demo-reel.html"><span data-lang="fr">Demo Reel 2026</span><span data-lang="en">Demo Reel 2026</span> →</a>
+    </nav>
+    <div class="lightbox" role="dialog" aria-modal="true">
+      <button class="lb-btn lb-close" type="button" aria-label="Close">×</button>
+      <button class="lb-btn lb-prev" type="button" aria-label="Previous">‹</button>
+      <img alt="">
+      <button class="lb-btn lb-next" type="button" aria-label="Next">›</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© 2026 Adrien Schaff</span>
+      <div class="footer-contact">
+        <a href="mailto:schaff.adrien@gmail.com">schaff.adrien@gmail.com</a>
+        <a href="tel:+33781798490">+33 7 81 79 84 90</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/main.js"></script>
+</body>
+</html>

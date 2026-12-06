@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Viktor — Adrien Schaff</title>
+  <meta name="description" content="Viktor — project by Adrien Schaff, CG artist.">
+  <meta property="og:title" content="Viktor — Adrien Schaff">
+  <meta property="og:description" content="Viktor — project by Adrien Schaff, CG artist.">
+  <meta property="og:image" content="assets/img/hero.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Permanent+Marker&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="index.html">Adrien Schaff</a>
+      <ul class="nav-links">
+        <li><a href="index.html"><span data-lang="fr">Accueil</span><span data-lang="en">Home</span></a></li>
+        <li><a href="fx.html"><span data-lang="fr">FX</span><span data-lang="en">FX</span></a></li>
+        <li><a href="rig.html"><span data-lang="fr">Rig</span><span data-lang="en">Rig</span></a></li>
+        <li><a href="lookdev.html"><span data-lang="fr">Lookdev</span><span data-lang="en">Lookdev</span></a></li>
+        <li><a href="modeling.html"><span data-lang="fr">Modélisation</span><span data-lang="en">Modeling</span></a></li>
+      </ul>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-set="fr">FR</button>
+        <button type="button" data-set="en">EN</button>
+      </div>
+      <button class="menu-btn" type="button" aria-label="Menu">
+        <svg width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="project-head">
+      <a class="back" href="index.html"><span data-lang="fr">← Tous les projets</span><span data-lang="en">← All projects</span></a>
+      <p class="card-cat"><span data-lang="fr">Illustration</span><span data-lang="en">Illustration</span></p>
+      <h1><span data-lang="fr">Viktor</span><span data-lang="en">Viktor</span></h1>
+    </section>
+    <section class="section project-media">
+        <div class="shots one">
+          <button class="shot" type="button"><img src="assets/img/viktor-poster.jpg" alt="Viktor" loading="lazy"></button>
+        </div>
+    </section>
+    <nav class="section project-nav">
+      <a href="project-rickshaw.html">← <span data-lang="fr">Pousse-pousse</span><span data-lang="en">Rickshaw</span></a>
+      <a href="project-swings.html"><span data-lang="fr">Balançoires</span><span data-lang="en">Swings</span> →</a>
+    </nav>
+    <div class="lightbox" role="dialog" aria-modal="true">
+      <button class="lb-btn lb-close" type="button" aria-label="Close">×</button>
+      <button class="lb-btn lb-prev" type="button" aria-label="Previous">‹</button>
+      <img alt="">
+      <button class="lb-btn lb-next" type="button" aria-label="Next">›</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© 2026 Adrien Schaff</span>
+      <div class="footer-contact">
+        <a href="mailto:schaff.adrien@gmail.com">schaff.adrien@gmail.com</a>
+        <a href="tel:+33781798490">+33 7 81 79 84 90</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/main.js"></script>
+</body>
+</html>
