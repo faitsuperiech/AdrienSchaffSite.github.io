@@ -265,3 +265,5 @@ html[lang="en"] [data-lang="fr"] { display: none !important; }
 }
 .tool img { width: 22px; height: 22px; object-fit: contain; }
 .tool:not(:has(img)) { padding-left: 14px; }
+.shot { display: block; width: 100%; }
+.shot img { max-height: 85vh; width: auto; max-width: 100%; margin: 0 auto; border-radius: var(--radius); }
