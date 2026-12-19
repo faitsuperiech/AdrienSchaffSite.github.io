@@ -102,3 +102,42 @@ document.querySelectorAll(".card[data-mp4]").forEach((card) => {
   });
   card.addEventListener("mouseleave", () => { v.pause(); card.classList.remove("playing"); });
 });
+
+// Category tags become links to hidden category pages (not in the top menu)
+(function () {
+  const pages = {
+    "fx": "fx.html", "rig": "rig.html", "lookdev": "lookdev.html",
+    "modeling": "modeling.html", "modélisation": "modeling.html",
+    "illustration": "illustration.html",
+    "generalist": "generalist.html", "généraliste": "generalist.html",
+  };
+  const here = location.pathname.split("/").pop() || "index.html";
+  document.querySelectorAll(".card-cat").forEach((cat) => {
+    // text is duplicated per language: use the English span when present
+    const en = cat.querySelector('[data-lang="en"]');
+    const label = (en ? en.textContent : cat.textContent).trim();
+    const parts = label.split("·").map((p) => p.trim());
+    const frag = document.createDocumentFragment();
+    const fr = cat.querySelector('[data-lang="fr"]');
+    const frParts = fr ? fr.textContent.split("·").map((p) => p.trim()) : parts;
+    let any = false;
+    const build = (list, lang) => {
+      const wrap = document.createElement("span");
+      wrap.dataset.lang = lang;
+      list.forEach((p, i) => {
+        if (i) wrap.append(" · ");
+        const target = pages[p.toLowerCase()];
+        if (target && target !== here) {
+          const a = document.createElement("a");
+          a.className = "tag-link"; a.href = target; a.textContent = p;
+          a.addEventListener("click", (e) => e.stopPropagation());
+          wrap.append(a); any = true;
+        } else wrap.append(p);
+      });
+      return wrap;
+    };
+    if (!en) return;
+    const f = build(frParts, "fr"), e = build(parts, "en");
+    if (any) cat.replaceChildren(f, e);
+  });
+})();

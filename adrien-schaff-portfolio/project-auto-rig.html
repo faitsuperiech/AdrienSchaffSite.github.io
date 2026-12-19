@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Autorig — Adrien Schaff</title>
+  <meta name="description" content="Autorig — project by Adrien Schaff, CG artist.">
+  <meta property="og:title" content="Autorig — Adrien Schaff">
+  <meta property="og:description" content="Autorig — project by Adrien Schaff, CG artist.">
+  <meta property="og:image" content="assets/img/hero.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Permanent+Marker&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="index.html">Adrien Schaff</a>
+      <span class="brand-sub">Rig &amp; FX</span>
+      <ul class="nav-links">
+        <li><a href="index.html"><span data-lang="fr">Accueil</span><span data-lang="en">Home</span></a></li>
+        <li><a href="fx.html"><span data-lang="fr">FX</span><span data-lang="en">FX</span></a></li>
+        <li><a href="rig.html"><span data-lang="fr">Rig</span><span data-lang="en">Rig</span></a></li>
+      </ul>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-set="fr">FR</button>
+        <button type="button" data-set="en">EN</button>
+      </div>
+      <button class="menu-btn" type="button" aria-label="Menu">
+        <svg width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="project-head">
+      <a class="back" href="index.html"><span data-lang="fr">&larr; Tous les projets</span><span data-lang="en">&larr; All projects</span></a>
+      <p class="card-cat"><span data-lang="fr">Rig &middot; Pipeline</span><span data-lang="en">Rig &middot; Pipeline</span></p>
+      <h1><span data-lang="fr">Autorig</span><span data-lang="en">Autorig</span></h1>
+      <p class="project-meta"><span data-lang="fr">Novembre 2026 &ndash; en cours</span><span data-lang="en">November 2026 &ndash; present</span></p>
+      <div class="project-desc">
+        <p data-lang="fr">J&rsquo;ai cr&eacute;&eacute; mon autorig pour tenir la d&eacute;adline tr&egrave;s serr&eacute;e du &laquo; fil rouge &raquo;, la premi&egrave;re production de court m&eacute;trage en groupe de mon cursus &agrave; l&rsquo;ESMA. Il a &eacute;t&eacute; con&ccedil;u pour offrir le maximum de modularit&eacute; possible : tout est s&eacute;par&eacute; en de nombreux petits scripts Python. Ce n&rsquo;est pas la fa&ccedil;on la plus optimis&eacute;e de proc&eacute;der, mais elle s&rsquo;est r&eacute;v&eacute;l&eacute;e tr&egrave;s utile pour le faire &eacute;voluer et le d&eacute;boguer.</p>
+        <p data-lang="en">I created my autorig to meet the very tight deadline of the &ldquo;fil rouge&rdquo;, the first group short film production of my curriculum at ESMA. It was built to offer as much modularity as I could manage: everything is split into many small Python scripts. While not the most optimised way to go about it, I found it really useful for expanding and debugging.</p>
+        <p data-lang="fr">Il repose sur un syst&egrave;me flexible de Blocks (bras, t&ecirc;te, pied&hellip;) compos&eacute;s de Modules (bras IK, bras FK, m&acirc;choire, l&egrave;vres&hellip;). Chaque module est construit &agrave; partir de guides (locators et curves) et peut &agrave; tout moment revenir &agrave; sa phase de guide : on d&eacute;place les guides et on reconstruit sans perdre le skin d&eacute;j&agrave; peint. Chaque module peut &ecirc;tre construit avec des contraintes bas&eacute;es sur des matrices et des math nodes, &agrave; la place des contraintes et d&eacute;formeurs Maya d&rsquo;origine, pour un portage plus fluide vers Houdini APEX.</p>
+        <p data-lang="en">It offers a flexible system of Blocks (arm, head, foot&hellip;) composed of Modules (IK arm, FK arm, jaw, lips&hellip;). Each module is built from guides (locators and curves), and at any time you can revert a module to its guide phase, move the guides and rebuild without losing already painted skin. Every module can be built with matrix and math based constraints instead of the original Maya constraints and deformers, so that porting the rig to Houdini APEX is smoother.</p>
+        <p data-lang="fr">Plusieurs ajouts sont en cours : si mon <a href="project-facial-rig.html"><u>autorig facial</u></a> me semble assez complet, mon <a href="project-character-rig.html"><u>rig corporel</u></a> manque encore de nombreux joints correctifs et de fonctions comme les breathers et les membres extensibles. Je travaille aussi sur une version du <a href="https://research.pixar.com/docs/2022.SiggraphPapers.GSF.pdf" target="_blank" rel="noopener"><u>syst&egrave;me de rig curvenet de Pixar</u></a>.</p>
+        <p data-lang="en">I am working on several additions: while I think my <a href="project-facial-rig.html"><u>facial autorig</u></a> is pretty complete, my <a href="project-character-rig.html"><u>body rig</u></a> still lacks a lot of corrective joints and features such as breathers and scalable limbs. I am also working on a version of <a href="https://research.pixar.com/docs/2022.SiggraphPapers.GSF.pdf" target="_blank" rel="noopener"><u>Pixar&rsquo;s curvenet rigging system</u></a>.</p>
+        <p data-lang="fr">J&rsquo;ai cod&eacute; moi-m&ecirc;me l&rsquo;ossature de cet autorig, mais la majeure partie du code est d&eacute;sormais &eacute;crite par Claude.</p>
+        <p data-lang="en">While I coded the framework of this autorig myself, most of the code is now written by Claude.</p>
+      </div>
+      <div class="tools"><span class="tools-label"><span data-lang="fr">Logiciels</span><span data-lang="en">Tools</span></span><ul><li class="tool"><img src="assets/img/tools/maya.png" alt="Maya" onerror="this.remove()"><span>Maya</span></li><li class="tool"><img src="assets/img/tools/vscode.png" alt="VS Code" onerror="this.remove()"><span>VS Code</span></li><li class="tool"><img src="assets/img/tools/python.webp" alt="Python" onerror="this.remove()"><span>Python</span></li></ul></div>
+    </section>
+    <section class="section project-media">
+        <video class="player" src="assets/video/auto-rig-walkthrough.mp4" poster="assets/img/auto-rig-walkthrough.jpg" controls playsinline preload="metadata"></video>
+    </section>
+    <nav class="section project-nav">
+      <a href="project-character-rig.html">&larr; <span data-lang="fr">Rig corporel</span><span data-lang="en">Body Rig</span></a>
+      <a href="project-facial-rig.html"><span data-lang="fr">Rig facial</span><span data-lang="en">Facial Rig</span> &rarr;</a>
+    </nav>
+    <div class="lightbox" role="dialog" aria-modal="true">
+      <button class="lb-btn lb-close" type="button" aria-label="Close">×</button>
+      <button class="lb-btn lb-prev" type="button" aria-label="Previous">‹</button>
+      <img alt="">
+      <button class="lb-btn lb-next" type="button" aria-label="Next">›</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© 2026 Adrien Schaff</span>
+      <div class="footer-contact">
+        <a href="mailto:schaff.adrien@gmail.com">schaff.adrien@gmail.com</a>
+        <a href="tel:+33781798490">+33 7 81 79 84 90</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/main.js"></script>
+</body>
+</html>
