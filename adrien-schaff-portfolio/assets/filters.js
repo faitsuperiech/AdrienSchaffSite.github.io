@@ -13,7 +13,7 @@
     "project-beaver.html":         { date: "2026-11", tags: ["fx", "modeling", "lookdev", "rig"], software: ["maya", "houdini"] },
     "project-character-rig.html":  { date: "2026-12", ongoing: true, tags: ["rig"], software: ["maya", "vscode"] },
     "project-auto-rig.html":       { date: "2026-12", ongoing: true, tags: ["rig", "pipeline"], software: ["maya", "vscode", "python"] },
-    "project-facial-rig.html":     { tags: ["rig"], software: ["maya"] },
+    "project-facial-rig.html":     { date: "2026-11", tags: ["rig"], software: ["maya", "vscode", "python"] },
     "project-spaceship.html":      { date: "2022", tags: ["modeling", "lookdev", "animation"], software: ["blender"] },
     "project-subway-station.html": { date: "2023-01", tags: ["modeling", "lookdev"], software: ["maya"] },
     "project-coffee-grinder.html": { tags: ["modeling", "lookdev"], software: ["maya", "renderman"] },

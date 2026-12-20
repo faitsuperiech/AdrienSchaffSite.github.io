@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Permanent+Marker&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261220b">
+  <link rel="stylesheet" href="assets/style.css?v=20261222">
 </head>
 <body>
   <header class="site-header">
@@ -39,14 +39,22 @@
       <a class="back" href="index.html"><span data-lang="fr">&larr; Tous les projets</span><span data-lang="en">&larr; All projects</span></a>
       <p class="card-cat"><span data-lang="fr">Rig</span><span data-lang="en">Rig</span></p>
       <h1><span data-lang="fr">Rig facial</span><span data-lang="en">Facial Rig</span></h1>
+      <p class="project-meta"><span data-lang="fr">Novembre 2026</span><span data-lang="en">November 2026</span></p>
       <div class="project-desc">
-        <p data-lang="fr">Le rig facial de <a href="project-auto-rig.html"><u>mon autorig</u></a>.</p>
-        <p data-lang="en">The facial rig from <a href="project-auto-rig.html"><u>my autorig</u></a>.</p>
+        <p data-lang="fr">Pour mon rig facial, j&rsquo;ai choisi une approche cartoon : chaque syst&egrave;me est vraiment modifiable gr&acirc;ce &agrave; des contr&ocirc;leurs de r&eacute;glage, par exemple pour d&eacute;finir &agrave; quel point les coins des l&egrave;vres se rapprochent du centre quand la bouche s&rsquo;ouvre, ou l&rsquo;endroit o&ugrave; les paupi&egrave;res se rejoignent.</p>
+        <p data-lang="en">For my facial rig I took a cartoony approach: every system is really modifiable with tuning controllers, for example setting how much the lip corners move toward the center when the mouth opens, or where the eyelids meet.</p>
+        <p data-lang="fr">Apr&egrave;s avoir fait un rig facial complet avec des ribbons sur un visage relais, j&rsquo;ai opt&eacute; pour des courbes, plus l&eacute;g&egrave;res et plus pr&eacute;visibles, et j&rsquo;ai tout plac&eacute; sur un visage relais pour faciliter les blendshapes et all&eacute;ger tout le personnage. L&rsquo;ensemble peut &ecirc;tre construit avec des contraintes, des math nodes et des d&eacute;formeurs bas&eacute;s sur des matrices plut&ocirc;t qu&rsquo;avec ceux de Maya. Tout est construit via <a href="project-auto-rig.html"><u>mon autorig</u></a> et skinn&eacute; avec ngSkinTools v2.</p>
+        <p data-lang="en">After making a whole facial rig with ribbons on a relay face, I settled on curves, which are lighter and more predictable, and placed everything on a relay face to make blendshapes easier and the whole character lighter. The whole thing can be built with math and matrix constraints and deformers instead of the Maya ones. Everything is built through <a href="project-auto-rig.html"><u>my autorig</u></a> and skinned with ngSkinTools v2.</p>
       </div>
-      <div class="tools"><span class="tools-label"><span data-lang="fr">Logiciels</span><span data-lang="en">Tools</span></span><ul><li class="tool"><img src="assets/img/tools/maya.png" alt="Maya" onerror="this.remove()"><span>Maya</span></li></ul></div>
+      <div class="tools"><span class="tools-label"><span data-lang="fr">Logiciels</span><span data-lang="en">Tools</span></span><ul><li class="tool"><img src="assets/img/tools/maya.png" alt="Maya" onerror="this.remove()"><span>Maya</span></li><li class="tool"><img src="assets/img/tools/vscode.png" alt="VS Code" onerror="this.remove()"><span>VS Code</span></li><li class="tool"><img src="assets/img/tools/python.webp" alt="Python" onerror="this.remove()"><span>Python</span></li><li class="tool"><span>ngSkinTools</span></li></ul></div>
     </section>
     <section class="section project-media">
-        <video class="player" src="assets/video/facial-rig.mp4" poster="assets/img/facial-rig.jpg" controls muted playsinline preload="metadata"></video>
+        <video class="player" src="assets/video/facial-rig.mp4" controls muted playsinline preload="metadata" poster="assets/img/posters/facial-rig.jpg"></video>
+        <div class="more-media">
+<div class="shots">
+          <button class="shot" type="button"><img src="assets/img/auto-rig-ui-1.png" alt="Autorig panel: the face modules, all built" loading="lazy"><span class="cap">Autorig</span></button>
+        </div>
+        </div>
     </section>
     <nav class="section project-nav">
       <a href="project-auto-rig.html">&larr; <span data-lang="fr">Autorig</span><span data-lang="en">Autorig</span></a>
@@ -70,6 +78,6 @@
     </div>
   </footer>
 
-  <script src="assets/main.js?v=20261220b"></script>
+  <script src="assets/main.js?v=20261222"></script>
 </body>
 </html>
