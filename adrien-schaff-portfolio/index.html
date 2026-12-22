@@ -7,12 +7,12 @@
   <meta name="description" content="Portfolio of Adrien Schaff, CG generalist student at ESMA, specialized in Pipeline, FX and Rigging.">
   <meta property="og:title" content="Adrien Schaff — CG Artist Portfolio">
   <meta property="og:description" content="Portfolio of Adrien Schaff, CG generalist student at ESMA, specialized in Pipeline, FX and Rigging.">
-  <meta property="og:image" content="assets/img/hero.jpg">
+  <meta property="og:image" content="assets/img/demo-reel.jpg">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Permanent+Marker&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261222">
+  <link rel="stylesheet" href="assets/style.css?v=20261223">
 </head>
 <body>
   <header class="site-header">
@@ -23,6 +23,7 @@
         <li><a href="index.html" aria-current="page"><span data-lang="fr">Accueil</span><span data-lang="en">Home</span></a></li>
         <li><a href="fx.html"><span data-lang="fr">FX</span><span data-lang="en">FX</span></a></li>
         <li><a href="rig.html"><span data-lang="fr">Rig</span><span data-lang="en">Rig</span></a></li>
+        <li class="nav-reel"><a href="project-demo-reel.html">Demo Reel</a></li>
       </ul>
       <div class="lang-toggle" role="group" aria-label="Language">
         <button type="button" data-set="fr">FR</button>
@@ -36,10 +37,13 @@
 
   <main>
     <section class="hero">
+      <video class="hero-video" data-src="assets/video/demo-reel-loop.mp4" poster="assets/img/demo-reel.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
       <div>
         <h1>Adrien Schaff</h1>
         <p class="tagline"><a href="fx.html">FX</a> · <a href="rig.html"><span data-lang="fr">Rigging</span><span data-lang="en">Rigging</span></a></p>
+        <button class="reel-btn" type="button" data-reel><span aria-hidden="true">&#9654;</span> <span data-lang="fr">Voir la d&eacute;mo reel</span><span data-lang="en">Watch demo reel</span></button>
       </div>
+      <button class="hero-pause" type="button" aria-label="Pause / Play">&#10074;&#10074;</button>
     </section>
 
     <section class="section">
@@ -71,7 +75,7 @@
       <div class="grid">
         <a class="card" href="project-firework.html" data-mp4="assets/video/firework.mp4"><img src="assets/img/firework.jpg" alt="Firework" loading="lazy"><span class="badge">▶</span><span class="card-info"><span class="card-title"><span data-lang="fr">Feu d’artifice</span><span data-lang="en">Firework</span></span><span class="card-cat"><span data-lang="fr">FX</span><span data-lang="en">FX</span></span></span></a>
         <a class="card" href="project-soap-bubble.html" data-mp4="assets/video/soap-bubble.mp4"><img src="assets/img/soap-bubble-comp.jpg" alt="Soap Bubble" loading="lazy"><span class="badge">▶</span><span class="card-info"><span class="card-title"><span data-lang="fr">Bulle de savon</span><span data-lang="en">Soap Bubble</span></span><span class="card-cat"><span data-lang="fr">FX</span><span data-lang="en">FX</span></span></span></a>
-        <a class="card" href="project-demo-reel.html" data-video="1QCnUfjDL5Q"><img src="assets/img/demo-reel.jpg" alt="Demo Reel 2026" loading="lazy"><span class="badge">▶</span><span class="card-info"><span class="card-title"><span data-lang="fr">Demo Reel 2026</span><span data-lang="en">Demo Reel 2026</span></span><span class="card-cat"><span data-lang="fr">Demo reel</span><span data-lang="en">Demo reel</span></span></span></a>
+        <a class="card" href="project-demo-reel.html" data-mp4="assets/video/demo-reel-loop.mp4"><img src="assets/img/demo-reel.jpg" alt="Demo Reel 2026" loading="lazy"><span class="badge">▶</span><span class="card-info"><span class="card-title"><span data-lang="fr">Demo Reel 2026</span><span data-lang="en">Demo Reel 2026</span></span><span class="card-cat"><span data-lang="fr">Demo reel</span><span data-lang="en">Demo reel</span></span></span></a>
         <a class="card" href="project-mask.html" data-mp4="assets/video/mask.mp4"><img src="assets/img/mask.jpg" alt="Mask" loading="lazy"><span class="badge">▶</span><span class="card-info"><span class="card-title"><span data-lang="fr">Masque</span><span data-lang="en">Mask</span></span><span class="card-cat"><span data-lang="fr">Rig</span><span data-lang="en">Rig</span></span></span></a>
         <a class="card" href="project-car-rig.html" data-video="uFzVyNPJHsU"><img src="assets/img/car-rig.jpg" alt="Car Rig" loading="lazy"><span class="badge">▶</span><span class="card-info"><span class="card-title"><span data-lang="fr">Rig de voiture</span><span data-lang="en">Car Rig</span></span><span class="card-cat"><span data-lang="fr">Rig</span><span data-lang="en">Rig</span></span></span></a>
         <a class="card" href="project-crab.html" data-mp4="assets/video/crab-render.mp4"><img src="assets/img/crab-underwater.jpg" alt="Pom Pom Crab" loading="lazy"><span class="badge">▶</span><span class="card-info"><span class="card-title"><span data-lang="fr">Crabe pompon</span><span data-lang="en">Pom Pom Crab</span></span><span class="card-cat"><span data-lang="fr">Modélisation · Lookdev · Rig</span><span data-lang="en">Modeling · Lookdev · Rig</span></span></span></a>
@@ -86,6 +90,10 @@
         <a class="card" href="project-concept-art.html"><img src="assets/img/concept-key-art.jpg" alt="Concept Art" loading="lazy"><span class="card-info"><span class="card-title"><span data-lang="fr">Concept art</span><span data-lang="en">Concept Art</span></span><span class="card-cat"><span data-lang="fr">Illustration</span><span data-lang="en">Illustration</span></span></span></a>
       </div>
     </section>
+    <dialog class="reel-dialog" aria-label="Demo reel">
+      <button class="reel-close" type="button" aria-label="Close">&#215;</button>
+      <video data-src="assets/video/demo-reel.mp4" poster="assets/img/demo-reel.jpg" controls playsinline preload="none"></video>
+    </dialog>
   </main>
 
   <footer class="site-footer">
@@ -98,7 +106,7 @@
     </div>
   </footer>
 
-  <script src="assets/main.js?v=20261222"></script>
-  <script src="assets/filters.js?v=20261222"></script>
+  <script src="assets/main.js?v=20261223"></script>
+  <script src="assets/filters.js?v=20261223"></script>
 </body>
 </html>

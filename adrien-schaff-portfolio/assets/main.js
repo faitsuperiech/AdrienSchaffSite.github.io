@@ -141,3 +141,39 @@ document.querySelectorAll(".card[data-mp4]").forEach((card) => {
     if (any) cat.replaceChildren(f, e);
   });
 })();
+
+// Home page: demo reel as a silent looping background + pop-up player with sound
+(function () {
+  const bg = document.querySelector(".hero-video");
+  if (!bg) return;
+  const pause = document.querySelector(".hero-pause");
+  const dialog = document.querySelector(".reel-dialog");
+  const reel = dialog.querySelector("video");
+  const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+    (navigator.connection && navigator.connection.saveData);
+  let wanted = !calm;
+
+  const icon = () => { pause.textContent = bg.paused ? "\u25B6" : "\u275A\u275A"; };
+  const play = () => {
+    if (!bg.src) bg.src = bg.dataset.src;
+    bg.muted = true;
+    const p = bg.play();
+    if (p) p.catch(() => {});
+  };
+  bg.addEventListener("play", icon);
+  bg.addEventListener("pause", icon);
+  pause.addEventListener("click", () => { wanted = bg.paused; if (wanted) play(); else bg.pause(); });
+  if (wanted) play();
+  icon();
+
+  document.querySelector("[data-reel]").addEventListener("click", () => {
+    bg.pause();
+    if (!reel.src) reel.src = reel.dataset.src;
+    dialog.showModal();
+    const p = reel.play();
+    if (p) p.catch(() => {});
+  });
+  dialog.querySelector(".reel-close").addEventListener("click", () => dialog.close());
+  dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
+  dialog.addEventListener("close", () => { reel.pause(); if (wanted) play(); });
+})();

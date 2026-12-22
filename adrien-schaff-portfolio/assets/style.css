@@ -328,3 +328,18 @@ button.filter:disabled { opacity: .35; cursor: default; }
 .video-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: start; }
 .video-pair .media-label { margin: 0 0 10px; }
 @media (max-width: 760px) { .video-pair { grid-template-columns: 1fr; } }
+
+/* Demo reel: looping background, watch button, pop-up player */
+.hero { overflow: hidden; background-image: url("img/demo-reel.jpg"); background-position: center; }
+.hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; pointer-events: none; }
+.hero::after { background: linear-gradient(180deg, rgba(15,16,16,.55) 0%, rgba(15,16,16,.65) 60%, var(--bg) 100%); }
+.reel-btn { margin-top: 28px; display: inline-flex; align-items: center; gap: 10px; background: var(--accent); color: #111; border: 0; border-radius: 999px; padding: 14px 26px; font: 600 14px/1 "Inter", sans-serif; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; transition: transform .2s, filter .2s; }
+.reel-btn:hover { transform: translateY(-2px); filter: brightness(1.08); }
+.hero-pause { position: absolute; right: 20px; bottom: 20px; width: 38px; height: 38px; border-radius: 50%; border: 1px solid rgba(255,255,255,.3); background: rgba(15,16,16,.55); color: #fff; font-size: 11px; cursor: pointer; }
+.reel-dialog { width: min(1100px, 94vw); max-height: 92vh; padding: 0; border: 0; border-radius: var(--radius); background: #000; overflow: visible; }
+.reel-dialog::backdrop { background: rgba(0,0,0,.88); }
+.reel-dialog video { display: block; width: 100%; max-height: 86vh; border-radius: var(--radius); }
+.reel-close { position: absolute; top: -44px; right: 0; background: none; border: 0; color: #fff; font-size: 34px; line-height: 1; cursor: pointer; }
+/* Phone header: keep the name and tag on one line each */
+.brand, .brand-sub { white-space: nowrap; }
+@media (max-width: 440px) { .nav { gap: 12px; padding: 14px 16px; } .brand { font-size: 18px; } .brand-sub { font-size: 11px; letter-spacing: .08em; } }
