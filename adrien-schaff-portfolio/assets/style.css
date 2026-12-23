@@ -343,3 +343,6 @@ button.filter:disabled { opacity: .35; cursor: default; }
 /* Phone header: keep the name and tag on one line each */
 .brand, .brand-sub { white-space: nowrap; }
 @media (max-width: 440px) { .nav { gap: 12px; padding: 14px 16px; } .brand { font-size: 18px; } .brand-sub { font-size: 11px; letter-spacing: .08em; } }
+
+.reel-btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 28px; padding: 0 16px; }
+.reel-btns .reel-btn { margin-top: 0; }

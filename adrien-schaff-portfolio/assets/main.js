@@ -154,8 +154,15 @@ document.querySelectorAll(".card[data-mp4]").forEach((card) => {
   let wanted = !calm;
 
   const icon = () => { pause.textContent = bg.paused ? "\u25B6" : "\u275A\u275A"; };
+  const loops = bg.dataset.src.split(" ");
+  let current = 0;
+  bg.addEventListener("ended", () => {
+    current = (current + 1) % loops.length;
+    bg.src = loops[current];
+    play();
+  });
   const play = () => {
-    if (!bg.src) bg.src = bg.dataset.src;
+    if (!bg.getAttribute("src")) bg.src = loops[current];
     bg.muted = true;
     const p = bg.play();
     if (p) p.catch(() => {});
@@ -166,13 +173,16 @@ document.querySelectorAll(".card[data-mp4]").forEach((card) => {
   if (wanted) play();
   icon();
 
-  document.querySelector("[data-reel]").addEventListener("click", () => {
+  document.querySelectorAll("[data-reel]").forEach((btn) => btn.addEventListener("click", () => {
     bg.pause();
-    if (!reel.src) reel.src = reel.dataset.src;
+    if (reel.getAttribute("src") !== btn.dataset.reel) {
+      reel.poster = btn.dataset.poster;
+      reel.src = btn.dataset.reel;
+    }
     dialog.showModal();
     const p = reel.play();
     if (p) p.catch(() => {});
-  });
+  }));
   dialog.querySelector(".reel-close").addEventListener("click", () => dialog.close());
   dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
   dialog.addEventListener("close", () => { reel.pause(); if (wanted) play(); });
